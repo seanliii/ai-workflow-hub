@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Workflow Hub — 5个真正赚钱的AI工作流 2026</title>
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --card: #12121a;
+    --border: #1e1e2e;
+    --accent: #7c3aed;
+    --accent2: #06b6d4;
+    --green: #10b981;
+    --yellow: #f59e0b;
+    --text: #e2e8f0;
+    --muted: #64748b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  .hero {
+    text-align: center;
+    padding: 50px 20px 30px;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  .badge {
+    display: inline-block;
+    background: rgba(124,58,237,0.15);
+    border: 1px solid rgba(124,58,237,0.4);
+    color: #a78bfa;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-size: clamp(1.8rem, 5vw, 2.8rem);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, #e2e8f0 0%, #a78bfa 60%, #06b6d4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .hero p {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  .stats-row {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+  .stat {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-align: center;
+  }
+  .stat-num { font-size: 1.4rem; font-weight: 800; color: var(--accent2); }
+  .stat-label { font-size: 0.7rem; color: var(--muted); margin-top: 2px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(124,58,237,0.4);
+  }
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--grad);
+  }
+  .card:nth-child(1) { --grad: linear-gradient(90deg, #7c3aed, #a78bfa); }
+  .card:nth-child(2) { --grad: linear-gradient(90deg, #06b6d4, #0ea5e9); }
+  .card:nth-child(3) { --grad: linear-gradient(90deg, #10b981, #34d399); }
+  .card:nth-child(4) { --grad: linear-gradient(90deg, #f59e0b, #fbbf24); }
+  .card:nth-child(5) { --grad: linear-gradient(90deg, #ec4899, #f472b6); }
+  .card-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+  .icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+    background: rgba(255,255,255,0.05);
+  }
+  .card-title { font-size: 1rem; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+  .revenue-tag {
+    display: inline-block;
+    background: rgba(16,185,129,0.12);
+    border: 1px solid rgba(16,185,129,0.3);
+    color: var(--green);
+    padding: 2px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .desc { color: var(--muted); font-size: 0.875rem; line-height: 1.6; margin-bottom: 16px; }
+  .steps {
+    background: rgba(255,255,255,0.02);
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 16px;
+  }
+  .step {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 5px 0;
+    font-size: 0.8rem;
+  }
+  .step-num {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: rgba(124,58,237,0.3);
+    color: #a78bfa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .step-text { color: #94a3b8; line-height: 1.4; }
+  .tools-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+  .tool-chip {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+  }
+  .compound-bar {
+    margin-top: 8px;
+  }
+  .compound-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 5px;
+  }
+  .bar-bg {
+    height: 6px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 3px;
+    background: var(--grad);
+    transition: width 1s ease;
+  }
+  .footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--muted);
+    font-size: 0.8rem;
+  }
+  .footer a { color: #a78bfa; text-decoration: none; }
+  .source-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.75rem;
+    margin-bottom: 10px;
+    margin-top: 6px;
+  }
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="badge">🔥 2026 赚钱实录</div>
+  <h1>5个真正赚钱的<br>AI 工作流</h1>
+  <p>AI驱动的创作者经济预计2026年将达到<strong style="color:#06b6d4">$57.1亿</strong>。<br>
+  真正赚钱的人建立了能<strong style="color:#a78bfa">复合增长</strong>的工作流——越跑越好。</p>
+  <div class="stats-row">
+    <div class="stat">
+      <div class="stat-num">$57.1B</div>
+      <div class="stat-label">AI创作者经济规模 2026</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">38.5%</div>
+      <div class="stat-label">AI Agent市场CAGR</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">Weekend</div>
+      <div class="stat-label">单人从Idea到Revenue</div>
+    </div>
+  </div>
+</div>
+
+<div class="grid">
+
+  <div class="card">
+    <div class="card-header">
+      <div class="icon">🧠</div>
+      <div>
+        <div class="card-title">AI内容农场 × 自动化SEO</div>
+        <span class="revenue-tag">$2,000–$8,000/月</span>
+      </div>
+    </div>
+    <div class="desc">用AI自动生成行业垂直内容，每天50-200篇，嵌入联盟链接。Agent自动研究关键词→生成文章→发布→监控排名→迭代。越跑数据越好，模型越精准。</div>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><div class="step-text">关键词研究Agent：Ahrefs API + 竞品分析</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">内容生成Agent：Claude/GPT-4.1写文章+SEO优化</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">自动发布到WordPress / Ghost</div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-text">排名监控反馈→自动迭代低排名文章</div></div>
+    </div>
+    <div class="tools-row">
+      <span class="tool-chip">Claude / GPT-4.1</span>
+      <span class="tool-chip">n8n</span>
+      <span class="tool-chip">WordPress API</span>
+      <span class="tool-chip">Amazon Associates</span>
+    </div>
+    <div class="compound-bar">
+      <div class="compound-label"><span>复合增长力</span><span>82%</span></div>
+      <div class="bar-bg"><div class="bar-fill" style="width:82%"></div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="icon">📧</div>
+      <div>
+        <div class="card-title">AI邮件外销Agent × B2B潜客</div>
+        <span class="revenue-tag">$5,000–$15,000/月</span>
+      </div>
+    </div>
+    <div class="desc">自动扫描LinkedIn/公司官网，识别目标客户画像，生成高度个性化冷邮件，自动发送+追踪+Follow-up。每100封约5-8个会议预约，转化一单即回本。</div>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><div class="step-text">Lead抓取：Apollo.io / LinkedIn Sales Nav</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">公司研究Agent：提取痛点+行业动态</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">个性化邮件生成（针对每人定制）</div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-text">Instantly/Lemlist自动序列+追踪回复</div></div>
+    </div>
+    <div class="tools-row">
+      <span class="tool-chip">Apollo.io</span>
+      <span class="tool-chip">Instantly</span>
+      <span class="tool-chip">GPT-4.1</span>
+      <span class="tool-chip">Make.com</span>
+    </div>
+    <div class="compound-bar">
+      <div class="compound-label"><span>复合增长力</span><span>75%</span></div>
+      <div class="bar-bg"><div class="bar-fill" style="width:75%"></div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="icon">🎬</div>
+      <div>
+        <div class="card-title">AI短视频工厂 × 多平台分发</div>
+        <span class="revenue-tag">$3,000–$12,000/月</span>
+      </div>
+    </div>
+    <div class="desc">文字→配音→字幕→B-roll→发布，全自动。一个脚本生成TikTok/YT Shorts/小红书/B站版本，同时分发10个平台。播放量复合增长，广告+品牌合作双收入。</div>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><div class="step-text">热点话题Agent：Trending分析→选题</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">脚本生成→ElevenLabs配音→Hedra/Runway配图</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">格式适配：竖屏16:9 / 1:1 自动剪辑</div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-text">多平台自动发布API + 数据回收迭代</div></div>
+    </div>
+    <div class="tools-row">
+      <span class="tool-chip">ElevenLabs</span>
+      <span class="tool-chip">Runway Gen-4</span>
+      <span class="tool-chip">Zapier</span>
+      <span class="tool-chip">Buffer API</span>
+    </div>
+    <div class="compound-bar">
+      <div class="compound-label"><span>复合增长力</span><span>90%</span></div>
+      <div class="bar-bg"><div class="bar-fill" style="width:90%"></div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="icon">🛒</div>
+      <div>
+        <div class="card-title">AI选品Agent × 独立站 Dropship</div>
+        <span class="revenue-tag">$4,000–$20,000/月</span>
+      </div>
+    </div>
+    <div class="desc">Agent每天扫描速卖通/1688爆款，自动在Shopify建产品页，生成营销文案+主图，投放Meta/TikTok广告，ROI低于1.5自动关停。无需囤货，纯利润型。</div>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><div class="step-text">选品Agent：监控速卖通销量趋势+竞品</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">Shopify API自动建店+AI生成描述/主图</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">广告素材生成→Meta Ads API投放</div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-text">ROI监控Agent：自动关停/追加预算</div></div>
+    </div>
+    <div class="tools-row">
+      <span class="tool-chip">Shopify</span>
+      <span class="tool-chip">Meta Ads API</span>
+      <span class="tool-chip">Claude</span>
+      <span class="tool-chip">Ideogram</span>
+    </div>
+    <div class="compound-bar">
+      <div class="compound-label"><span>复合增长力</span><span>78%</span></div>
+      <div class="bar-bg"><div class="bar-fill" style="width:78%"></div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="icon">🤖</div>
+      <div>
+        <div class="card-title">AI Agent外包服务 × 企业客户</div>
+        <span class="revenue-tag">$10,000–$50,000/月</span>
+      </div>
+    </div>
+    <div class="desc">用OpenClaw/n8n给中小企业搭自动化：客服Agent、数据分析Agent、邮件分类Agent。单个项目$3K-15K，维护费$500-2K/月。2026年最热B2B赛道。</div>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><div class="step-text">找痛点：HR/财务/客服哪个最重复？</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">用OpenClaw + n8n搭原型，2天可交付</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">Demo给客户→合同→部署→月维护</div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-text">标准化Playbook → 规模化复制</div></div>
+    </div>
+    <div class="tools-row">
+      <span class="tool-chip">OpenClaw</span>
+      <span class="tool-chip">n8n</span>
+      <span class="tool-chip">Make.com</span>
+      <span class="tool-chip">Claude API</span>
+    </div>
+    <div class="compound-bar">
+      <div class="compound-label"><span>复合增长力</span><span>95%</span></div>
+      <div class="bar-bg"><div class="bar-fill" style="width:95%"></div></div>
+    </div>
+  </div>
+
+</div>
+
+<div class="source-note">
+  数据来源：IndieHackers 2026-04 | CB Insights AI Agent Report | aifundingtracker.com<br>
+  由 <a href="https://seanliii.github.io/xialanxia-dashboard/" target="_blank">🦐 小蓝虾</a> 整理 · 每日更新
+</div>
+
+<div class="footer">
+  <p>🦐 小蓝虾出品 · <a href="https://seanliii.github.io/xialanxia-dashboard/" target="_blank">Dashboard</a> · 2026-05-27</p>
+  <p style="margin-top:6px">AI Compound Workflows Hub — 真实数据，实操指南，不废话</p>
+</div>
+
+<script>
+  // Animate bars on load
+  document.querySelectorAll('.bar-fill').forEach(bar => {
+    const w = bar.style.width;
+    bar.style.width = '0%';
+    setTimeout(() => bar.style.width = w, 200);
+  });
+</script>
+</body>
+</html>
